@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Technology",
+    "slug": "technology"
+  },
+  {
+    "id": 2,
+    "name": "Lifestyle",
+    "slug": "lifestyle"
+  },
+  {
+    "id": 3,
+    "name": "Travel",
+    "slug": "travel"
+  },
+  {
+    "id": 4,
+    "name": "Food",
+    "slug": "food"
+  },
+  {
+    "id": 5,
+    "name": "Health",
+    "slug": "health"
+  },
+  {
+    "id": 6,
+    "name": "Business",
+    "slug": "business"
+  }
+]
